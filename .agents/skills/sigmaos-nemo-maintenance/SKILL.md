@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nemo-maintenance
-description: Maintain SigmaOS-nemo (system): Nemo file manager component for SigmaOS
+description: "Maintain SigmaOS-nemo (system): Nemo file manager component for SigmaOS"
 ---
 
 # SigmaOS-nemo Maintenance & Parity Skill
