@@ -7,6 +7,12 @@
 - **Provides:** `component`
 - **Depends on:** `SigmaOS-system`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-file-manager`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-file-manager. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
