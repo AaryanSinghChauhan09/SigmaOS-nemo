@@ -1,6 +1,6 @@
 # SigmaOS-nemo Component Wiki
 
-Nemo file manager component for SigmaOS
+Nemo file manager component port
 
 ## Component contract
 
