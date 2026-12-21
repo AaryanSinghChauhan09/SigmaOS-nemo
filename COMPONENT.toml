@@ -3,7 +3,7 @@ name = "SigmaOS-nemo"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Nemo file manager component for SigmaOS"
+description = "Nemo file manager component port"
 upstream = []
 
 [contract]
