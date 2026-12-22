@@ -3,7 +3,7 @@ name = "sigmaos_nemo"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS nemo component SigmaOS-native component"
+description = "Nemo file manager component port"
 
 [lib]
 name = "sigmaos_nemo"
