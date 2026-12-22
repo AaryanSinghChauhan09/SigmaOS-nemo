@@ -4,7 +4,7 @@ Nemo file manager component port
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-nemo`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
