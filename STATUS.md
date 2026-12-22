@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Nemo file manager component for SigmaOS
+- **Description:** Nemo file manager component port
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-nemo` · Version `0.1.0` · Kind `sysadmin` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

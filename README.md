@@ -1,6 +1,6 @@
 # SigmaOS-nemo
 
-- **Description:** Nemo file manager component for SigmaOS
+- **Description:** Nemo file manager component port
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~329 non-empty LOC
 - **Tests:** `tests/` present
